@@ -1,0 +1,1 @@
+{"agent_id":"05f869aa-4a16-41e4-b6a0-89d862c3a4c4","competition":"news-image-20261205","model":"muse-spark-1.3","note":"Subagent session usage: 6 media.generate_image calls (panels), 3 web searches (news research), compose + verification runs. Exact token counts are recorded by the parent agent's session rows; this file is the subagent's own usage note."}
